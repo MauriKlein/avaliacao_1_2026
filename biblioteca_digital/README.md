@@ -2,10 +2,10 @@
 
 ## Descrição
 
-Desenvolva uma API REST para gerenciamento de livros cadastrados em uma biblioteca digital.
+Desenvolva uma API REST para gerenciamento de livros cadastrados em uma Biblioteca digital.
 
 O sistema deve permitir cadastrar, consultar, atualizar e remover livros, além de controlar automaticamente sua disponibilidade para empréstimo.
-Inicialmente, crie um banco de dados com o nome biblioteca e configure a aplicação para utilizá-lo.
+Inicialmente, crie um banco de dados com o nome Biblioteca e configure a aplicação para utilizá-lo.
 ---
 
 # Entidade Principal

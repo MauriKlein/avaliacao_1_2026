@@ -9,10 +9,10 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>com</groupId>
-    <artifactId>biblioteca_digital</artifactId>
+    <artifactId>Biblioteca_digital</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>biblioteca_digital</name>
-    <description>biblioteca_digital</description>
+    <name>Biblioteca_digital</name>
+    <description>Biblioteca_digital</description>
     <url/>
     <licenses>
         <license/>
